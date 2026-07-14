@@ -1,20 +1,20 @@
 # INITIAL WARNING ORDER
 
 ## Why
-To ensure that hostile maritime activity does not interfere with national shipping and offshore assets in the Western Approaches, while maintaining operational flexibility and avoiding actions that could be misinterpreted as crossing into adversary waters.
+To ensure that hostile maritime activity does not interfere with national shipping and offshore assets in the Western Approaches and to maintain a high state of readiness for rapid response.
 
 ## What
-Conduct surveillance and deterrence operations, enhance ISR efforts, and coordinate with air and coast guard authorities.
+Conduct continuous surveillance and monitoring of the Western Approaches, maintain a high state of readiness, establish and maintain communication channels with air and coast guard authorities, and enhance intelligence collection activities.
 
 ## Where
 Western Approaches
 
 ## When
-Not stated - seek clarification.
+At short notice
 
 ## Who
 Maritime Theatre Command
 
 ## What Else
-Maintain a high state of readiness, avoid actions that could lead to a significant escalation, and develop options for rapid transition from deterrence to denial.
+Avoid actions that may be interpreted as crossing into adversary waters or escalating the situation, and prepare for potential escalation while maintaining operational flexibility and protecting valuable assets.
 

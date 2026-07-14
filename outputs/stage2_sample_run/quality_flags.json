@@ -1,13 +1,9 @@
 {
-  "missing_elements": [
-    "Initial Warning Order element incomplete: when"
-  ],
+  "missing_elements": [],
   "ambiguity_flags": [
-    "Ambiguity marker found: not stated",
-    "Ambiguity marker found: seek clarification",
     "Ambiguity marker found: unknown"
   ],
   "contradiction_flags": [],
   "human_review_required": true,
-  "quality_score": 0.93
+  "quality_score": 1.0
 }
