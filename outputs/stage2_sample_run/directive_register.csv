@@ -1,0 +1,7 @@
+directive_id,source,extracted_direction,category,confidence,remarks
+D1,Higher HQ / Unknown,Ensure that hostile maritime activity does not interfere with national shipping and offshore assets in the Western Approaches.,Mission,1.0,Direct mission to be executed.
+D2,Higher HQ / Unknown,Prepare to undertake operations below the threshold of major escalation.,Restriction,1.0,Operations must remain below the threshold of major escalation.
+D3,Higher HQ / Unknown,Be ready at short notice.,Logistics,1.0,Force readiness must be maintained at a high state.
+D4,Higher HQ / Unknown,Coordinate with air and coast guard authorities as required.,Command,1.0,Coordination with air and coast guard authorities is required.
+D5,Higher HQ / Unknown,Enhance ISR effort immediately.,ISR,1.0,Immediate enhancement of ISR capabilities is required.
+D6,Higher HQ / Unknown,Avoid actions that may be interpreted as crossing into adversary waters.,ROE,1.0,Operations must avoid actions that could be misinterpreted as crossing into adversary waters.

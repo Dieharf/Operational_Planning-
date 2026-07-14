@@ -1,0 +1,433 @@
+{
+  "mission_id": "M1",
+  "directive_register": [
+    {
+      "directive_id": "D1",
+      "source": "Higher HQ / Unknown",
+      "extracted_direction": "Ensure that hostile maritime activity does not interfere with national shipping and offshore assets in the Western Approaches.",
+      "category": "Mission",
+      "confidence": 1.0,
+      "remarks": "Direct mission to be executed."
+    },
+    {
+      "directive_id": "D2",
+      "source": "Higher HQ / Unknown",
+      "extracted_direction": "Prepare to undertake operations below the threshold of major escalation.",
+      "category": "Restriction",
+      "confidence": 1.0,
+      "remarks": "Operations must remain below the threshold of major escalation."
+    },
+    {
+      "directive_id": "D3",
+      "source": "Higher HQ / Unknown",
+      "extracted_direction": "Be ready at short notice.",
+      "category": "Logistics",
+      "confidence": 1.0,
+      "remarks": "Force readiness must be maintained at a high state."
+    },
+    {
+      "directive_id": "D4",
+      "source": "Higher HQ / Unknown",
+      "extracted_direction": "Coordinate with air and coast guard authorities as required.",
+      "category": "Command",
+      "confidence": 1.0,
+      "remarks": "Coordination with air and coast guard authorities is required."
+    },
+    {
+      "directive_id": "D5",
+      "source": "Higher HQ / Unknown",
+      "extracted_direction": "Enhance ISR effort immediately.",
+      "category": "ISR",
+      "confidence": 1.0,
+      "remarks": "Immediate enhancement of ISR capabilities is required."
+    },
+    {
+      "directive_id": "D6",
+      "source": "Higher HQ / Unknown",
+      "extracted_direction": "Avoid actions that may be interpreted as crossing into adversary waters.",
+      "category": "ROE",
+      "confidence": 1.0,
+      "remarks": "Operations must avoid actions that could be misinterpreted as crossing into adversary waters."
+    }
+  ],
+  "four_cf": [
+    {
+      "factor": "Ensure national shipping and offshore assets are not interfered with.",
+      "deduction": "Hostile maritime activity must be monitored and deterred.",
+      "implication": "Maritime Theatre Command must prepare to conduct operations in the Western Approaches.",
+      "output_type": "Planning Guidance / Task",
+      "output_text": "Conduct surveillance and deterrence operations in the Western Approaches to prevent hostile maritime activity from interfering with national shipping and offshore assets.",
+      "priority": "High",
+      "confidence": 1.0,
+      "traceability": "D1"
+    },
+    {
+      "factor": "Operations must remain below the threshold of major escalation.",
+      "deduction": "Operations should be conducted with caution to avoid escalation.",
+      "implication": "Maritime Theatre Command must avoid actions that could lead to a significant escalation.",
+      "output_type": "Constraint",
+      "output_text": "Operations must remain below the threshold of major escalation and avoid actions that could lead to a significant escalation.",
+      "priority": "High",
+      "confidence": 1.0,
+      "traceability": "D2"
+    },
+    {
+      "factor": "Force must be ready at short notice.",
+      "deduction": "High readiness is required.",
+      "implication": "Maritime Theatre Command must maintain a high state of readiness.",
+      "output_type": "Planning Guidance / DP",
+      "output_text": "Maintain a high state of readiness and ensure forces are prepared for immediate deployment.",
+      "priority": "High",
+      "confidence": 1.0,
+      "traceability": "D3"
+    },
+    {
+      "factor": "Coordination with air and coast guard authorities is required.",
+      "deduction": "Collaboration with other services is necessary.",
+      "implication": "Maritime Theatre Command must coordinate with air and coast guard authorities as required.",
+      "output_type": "Planning Guidance / Task",
+      "output_text": "Coordinate with air and coast guard authorities for joint operations and intelligence sharing.",
+      "priority": "High",
+      "confidence": 1.0,
+      "traceability": "D4"
+    },
+    {
+      "factor": "Enhance ISR effort immediately.",
+      "deduction": "Increased intelligence gathering is necessary.",
+      "implication": "Maritime Theatre Command must enhance its ISR capabilities.",
+      "output_type": "Planning Guidance / Task",
+      "output_text": "Enhance ISR efforts to provide real-time intelligence on hostile maritime activity.",
+      "priority": "High",
+      "confidence": 1.0,
+      "traceability": "D5"
+    },
+    {
+      "factor": "Avoid actions that may be interpreted as crossing into adversary waters.",
+      "deduction": "Operations must be conducted with caution to avoid misinterpretation.",
+      "implication": "Maritime Theatre Command must avoid actions that could be misinterpreted as crossing into adversary waters.",
+      "output_type": "Constraint",
+      "output_text": "Avoid actions that could be misinterpreted as crossing into adversary waters.",
+      "priority": "High",
+      "confidence": 1.0,
+      "traceability": "D6"
+    }
+  ],
+  "higher_assumptions": [
+    {
+      "assumption": "National shipping and offshore assets are at risk from hostile maritime activity.",
+      "indicator": "Hostile maritime activity in the Western Approaches.",
+      "contra_indicator": "No reports of hostile maritime activity in the Western Approaches.",
+      "output_type": "CCIR",
+      "output_text": "CCIR: Determine the current status and level of hostile maritime activity in the Western Approaches.",
+      "priority": "High",
+      "confidence": 0.8
+    },
+    {
+      "assumption": "The operation can remain below the threshold of major escalation.",
+      "indicator": "Actions taken do not provoke a significant response from the adversary.",
+      "contra_indicator": "Adversary responds with significant escalation.",
+      "output_type": "CCIR",
+      "output_text": "CCIR: Monitor the adversary's response to operations to ensure they remain below the threshold of major escalation.",
+      "priority": "High",
+      "confidence": 0.7
+    },
+    {
+      "assumption": "The force can be ready at short notice.",
+      "indicator": "Force readiness levels are maintained and can be rapidly mobilized.",
+      "contra_indicator": "Force readiness levels are not maintained and cannot be rapidly mobilized.",
+      "output_type": "IR",
+      "output_text": "IR: Confirm that the force can be ready for immediate deployment.",
+      "priority": "High",
+      "confidence": 0.9
+    },
+    {
+      "assumption": "Coordination with air and coast guard authorities is effective.",
+      "indicator": "Successful joint operations and intelligence sharing.",
+      "contra_indicator": "Ineffective joint operations and intelligence sharing.",
+      "output_type": "IR",
+      "output_text": "IR: Verify the effectiveness of coordination with air and coast guard authorities.",
+      "priority": "High",
+      "confidence": 0.8
+    },
+    {
+      "assumption": "Enhanced ISR efforts will provide real-time intelligence.",
+      "indicator": "Real-time intelligence on hostile maritime activity is available.",
+      "contra_indicator": "No real-time intelligence on hostile maritime activity is available.",
+      "output_type": "CCIR",
+      "output_text": "CCIR: Ensure real-time intelligence on hostile maritime activity is available.",
+      "priority": "High",
+      "confidence": 0.9
+    },
+    {
+      "assumption": "Actions will not be misinterpreted as crossing into adversary waters.",
+      "indicator": "Actions are conducted with caution and do not provoke a misinterpretation.",
+      "contra_indicator": "Actions are misinterpreted as crossing into adversary waters.",
+      "output_type": "CCIR",
+      "output_text": "CCIR: Monitor the interpretation of actions to ensure they are not misinterpreted as crossing into adversary waters.",
+      "priority": "High",
+      "confidence": 0.8
+    }
+  ],
+  "command_relationships": [
+    {
+      "controlling_hq": "Maritime Theatre Command",
+      "supported_hq": "",
+      "supporting_hq": "Air and Coast Guard Authorities",
+      "relationship": "Coordinating Authority",
+      "remarks": "The force should coordinate with air and coast guard authorities as required."
+    }
+  ],
+  "commander_guidance": [
+    {
+      "guidance_about": "Maintain freedom of action",
+      "parameters": "While avoiding premature commitment of high-value units",
+      "implication": "Ensure operational flexibility while preserving high-value assets for later use",
+      "output_type": "Planning Guidance / Task",
+      "output_text": "Maintain operational flexibility while avoiding premature commitment of high-value units",
+      "priority": "High",
+      "confidence": 1.0
+    },
+    {
+      "guidance_about": "ISR confidence",
+      "parameters": "Should drive movement of the main body",
+      "implication": "ISR data will dictate when and how to move the main force",
+      "output_type": "Planning Guidance / Task",
+      "output_text": "Move the main body based on ISR confidence",
+      "priority": "High",
+      "confidence": 1.0
+    },
+    {
+      "guidance_about": "Develop options",
+      "parameters": "For rapid transition from deterrence to denial if hostile forces close the operating area",
+      "implication": "Prepare for a range of contingencies to respond quickly to hostile actions",
+      "output_type": "Planning Guidance / Task",
+      "output_text": "Develop options for rapid transition from deterrence to denial",
+      "priority": "High",
+      "confidence": 1.0
+    },
+    {
+      "guidance_about": "Identify critical intelligence gaps",
+      "parameters": "Early",
+      "implication": "Proactively address intelligence deficiencies to inform decision-making",
+      "output_type": "Planning Guidance / Task",
+      "output_text": "Identify and address critical intelligence gaps early",
+      "priority": "High",
+      "confidence": 1.0
+    }
+  ],
+  "warning_order": {
+    "why": "To ensure that hostile maritime activity does not interfere with national shipping and offshore assets in the Western Approaches, while maintaining operational flexibility and avoiding actions that could be misinterpreted as crossing into adversary waters.",
+    "what": "Conduct surveillance and deterrence operations, enhance ISR efforts, and coordinate with air and coast guard authorities.",
+    "where": "Western Approaches",
+    "when": "Not stated - seek clarification.",
+    "who": "Maritime Theatre Command",
+    "what_else": "Maintain a high state of readiness, avoid actions that could lead to a significant escalation, and develop options for rapid transition from deterrence to denial."
+  },
+  "master_planning_register": [
+    {
+      "source_step": "1.1 / 1.2 / 1.3 / 1.5 / 1.6",
+      "source_item": "Ensure that hostile maritime activity does not interfere with national shipping and offshore assets in the Western Approaches.",
+      "output_type": "Planning Guidance / Task",
+      "description": "Conduct surveillance and deterrence operations in the Western Approaches to prevent hostile maritime activity from interfering with national shipping and offshore assets.",
+      "priority": "High",
+      "dependency": "",
+      "confidence": 1.0,
+      "responsible_staff": "Ops",
+      "status": "Draft",
+      "ahp_priority_score": 1.0
+    },
+    {
+      "source_step": "1.1 / 1.2 / 1.3 / 1.5 / 1.6",
+      "source_item": "Operations must remain below the threshold of major escalation.",
+      "output_type": "Constraint",
+      "description": "Operations must remain below the threshold of major escalation and avoid actions that could lead to a significant escalation.",
+      "priority": "High",
+      "dependency": "",
+      "confidence": 1.0,
+      "responsible_staff": "Legal",
+      "status": "Draft",
+      "ahp_priority_score": 1.0
+    },
+    {
+      "source_step": "1.1 / 1.2 / 1.3 / 1.5 / 1.6",
+      "source_item": "Be ready at short notice.",
+      "output_type": "Planning Guidance / DP",
+      "description": "Maintain a high state of readiness and ensure forces are prepared for immediate deployment.",
+      "priority": "High",
+      "dependency": "",
+      "confidence": 1.0,
+      "responsible_staff": "Logistics",
+      "status": "Draft",
+      "ahp_priority_score": 1.0
+    },
+    {
+      "source_step": "1.1 / 1.2 / 1.3 / 1.5 / 1.6",
+      "source_item": "Coordinate with air and coast guard authorities as required.",
+      "output_type": "Planning Guidance / Task",
+      "description": "Coordinate with air and coast guard authorities for joint operations and intelligence sharing.",
+      "priority": "High",
+      "dependency": "",
+      "confidence": 1.0,
+      "responsible_staff": "Int",
+      "status": "Draft",
+      "ahp_priority_score": 1.0
+    },
+    {
+      "source_step": "1.1 / 1.2 / 1.3 / 1.5 / 1.6",
+      "source_item": "Enhance ISR effort immediately.",
+      "output_type": "Planning Guidance / Task",
+      "description": "Enhance ISR efforts to provide real-time intelligence on hostile maritime activity.",
+      "priority": "High",
+      "dependency": "",
+      "confidence": 1.0,
+      "responsible_staff": "Int",
+      "status": "Draft",
+      "ahp_priority_score": 1.0
+    },
+    {
+      "source_step": "1.1 / 1.2 / 1.3 / 1.5 / 1.6",
+      "source_item": "Avoid actions that may be interpreted as crossing into adversary waters.",
+      "output_type": "Constraint",
+      "description": "Avoid actions that could be misinterpreted as crossing into adversary waters.",
+      "priority": "High",
+      "dependency": "",
+      "confidence": 1.0,
+      "responsible_staff": "Legal",
+      "status": "Draft",
+      "ahp_priority_score": 1.0
+    },
+    {
+      "source_step": "1.1 / 1.2 / 1.3 / 1.5 / 1.6",
+      "source_item": "Maintain freedom of action while avoiding premature commitment of high-value units.",
+      "output_type": "Planning Guidance / Task",
+      "description": "Maintain operational flexibility while avoiding premature commitment of high-value units",
+      "priority": "High",
+      "dependency": "",
+      "confidence": 1.0,
+      "responsible_staff": "Ops",
+      "status": "Draft",
+      "ahp_priority_score": 1.0
+    },
+    {
+      "source_step": "1.1 / 1.2 / 1.3 / 1.5 / 1.6",
+      "source_item": "ISR confidence should drive movement of the main body.",
+      "output_type": "Planning Guidance / Task",
+      "description": "Move the main body based on ISR confidence",
+      "priority": "High",
+      "dependency": "",
+      "confidence": 1.0,
+      "responsible_staff": "Int",
+      "status": "Draft",
+      "ahp_priority_score": 1.0
+    },
+    {
+      "source_step": "1.1 / 1.2 / 1.3 / 1.5 / 1.6",
+      "source_item": "Develop options for rapid transition from deterrence to denial if hostile forces close the operating area.",
+      "output_type": "Planning Guidance / Task",
+      "description": "Develop options for rapid transition from deterrence to denial",
+      "priority": "High",
+      "dependency": "",
+      "confidence": 1.0,
+      "responsible_staff": "Plans",
+      "status": "Draft",
+      "ahp_priority_score": 1.0
+    },
+    {
+      "source_step": "1.1 / 1.2 / 1.3 / 1.5 / 1.6",
+      "source_item": "Identify and address critical intelligence gaps early.",
+      "output_type": "Planning Guidance / Task",
+      "description": "Identify and address critical intelligence gaps early",
+      "priority": "High",
+      "dependency": "",
+      "confidence": 1.0,
+      "responsible_staff": "Int",
+      "status": "Draft",
+      "ahp_priority_score": 1.0
+    },
+    {
+      "source_step": "1.1 / 1.2 / 1.3 / 1.5 / 1.6",
+      "source_item": "IR: Confirm that the force can be ready for immediate deployment.",
+      "output_type": "IR",
+      "description": "IR: Confirm that the force can be ready for immediate deployment.",
+      "priority": "High",
+      "dependency": "",
+      "confidence": 0.9,
+      "responsible_staff": "Logistics",
+      "status": "Draft",
+      "ahp_priority_score": 0.97
+    },
+    {
+      "source_step": "1.1 / 1.2 / 1.3 / 1.5 / 1.6",
+      "source_item": "CCIR: Ensure real-time intelligence on hostile maritime activity is available.",
+      "output_type": "CCIR",
+      "description": "CCIR: Ensure real-time intelligence on hostile maritime activity is available.",
+      "priority": "High",
+      "dependency": "",
+      "confidence": 0.9,
+      "responsible_staff": "Int",
+      "status": "Draft",
+      "ahp_priority_score": 0.97
+    },
+    {
+      "source_step": "1.1 / 1.2 / 1.3 / 1.5 / 1.6",
+      "source_item": "CCIR: Determine the current status and level of hostile maritime activity in the Western Approaches.",
+      "output_type": "CCIR",
+      "description": "CCIR: Determine the current status and level of hostile maritime activity in the Western Approaches.",
+      "priority": "High",
+      "dependency": "",
+      "confidence": 0.8,
+      "responsible_staff": "Int",
+      "status": "Draft",
+      "ahp_priority_score": 0.94
+    },
+    {
+      "source_step": "1.1 / 1.2 / 1.3 / 1.5 / 1.6",
+      "source_item": "IR: Verify the effectiveness of coordination with air and coast guard authorities.",
+      "output_type": "IR",
+      "description": "IR: Verify the effectiveness of coordination with air and coast guard authorities.",
+      "priority": "High",
+      "dependency": "",
+      "confidence": 0.8,
+      "responsible_staff": "Int",
+      "status": "Draft",
+      "ahp_priority_score": 0.94
+    },
+    {
+      "source_step": "1.1 / 1.2 / 1.3 / 1.5 / 1.6",
+      "source_item": "CCIR: Monitor the interpretation of actions to ensure they are not misinterpreted as crossing into adversary waters.",
+      "output_type": "CCIR",
+      "description": "CCIR: Monitor the interpretation of actions to ensure they are not misinterpreted as crossing into adversary waters.",
+      "priority": "High",
+      "dependency": "",
+      "confidence": 0.8,
+      "responsible_staff": "Int",
+      "status": "Draft",
+      "ahp_priority_score": 0.94
+    },
+    {
+      "source_step": "1.1 / 1.2 / 1.3 / 1.5 / 1.6",
+      "source_item": "CCIR: Monitor the adversary's response to operations to ensure they remain below the threshold of major escalation.",
+      "output_type": "CCIR",
+      "description": "CCIR: Monitor the adversary's response to operations to ensure they remain below the threshold of major escalation.",
+      "priority": "High",
+      "dependency": "",
+      "confidence": 0.7,
+      "responsible_staff": "Int",
+      "status": "Draft",
+      "ahp_priority_score": 0.91
+    }
+  ],
+  "quality_flags": {
+    "missing_elements": [
+      "Initial Warning Order element incomplete: when"
+    ],
+    "ambiguity_flags": [
+      "Ambiguity marker found: not stated",
+      "Ambiguity marker found: seek clarification",
+      "Ambiguity marker found: unknown"
+    ],
+    "contradiction_flags": [],
+    "human_review_required": true,
+    "quality_score": 0.93
+  }
+}
