@@ -1,0 +1,34 @@
+phase: Phase One - Setup Only
+base_model_policy:
+  load_base_model_in_phase_one: false
+  base_model_provider: colab_or_local_runtime
+  preferred_runtime: Google Colab A100
+  base_model_source_options:
+  - local_runtime_path
+  - google_drive_model_path
+  - pre-mounted_model_directory
+  - other_non_huggingface_model_source
+  do_not_force_huggingface_base_model_loading: true
+adapter_policy:
+  qlora_adapter_required_in_later_phase: true
+  adapter_storage_local_path: adapters/step1_copp_noa_adapter/
+  huggingface_adapter_storage_allowed: true
+  huggingface_adapter_storage_use: store adapters only, not mandatory for base model
+    loading
+  adapter_hub_repo_placeholder: YOUR_HF_USERNAME/copp-noa-step1-adapter
+  push_adapter_to_hub_default: false
+future_training_purpose:
+  qlora_should_train:
+  - COPP Step 1 output grammar
+  - source authority discipline
+  - 4-column reasoning
+  - assumption logic
+  - IR and CCIR generation
+  - MOE and MOP creation
+  - commander-readable explanation
+  - force-structuring relevance
+  qlora_should_not_do:
+  - invent facts
+  - create more data without source grounding
+  - convert enemy intent into own directive
+  - replace human review

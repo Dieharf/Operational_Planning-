@@ -1,0 +1,64 @@
+{
+  "project_name": "Integrated COPP-NOA Quantitative Decision Support Framework",
+  "project_short_name": "COPP_NOA_STEP1",
+  "run_id": "20260726_231122",
+  "run_name": "step1_run_20260726_231122",
+  "phase": "Phase One - Repository, Configuration and Source Setup",
+  "created_at": "2026-07-26 23:15:44",
+  "repository": {
+    "github_repo_url": "https://github.com/Dieharf/Operational_Planning-.git",
+    "branch": "step1-phase1-repo-source-setup",
+    "local_repo_dir": "/content/Operational_Planning-",
+    "run_dir_relative": "outputs/step1_runs/step1_run_20260726_231122",
+    "run_dir_absolute": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260726_231122"
+  },
+  "phase_one_scope": {
+    "included": [
+      "git clone",
+      "branch creation",
+      "folder structure",
+      "configuration files",
+      "source upload",
+      "source file register",
+      "execution manifest"
+    ],
+    "not_included": [
+      "LLM loading",
+      "QLoRA training",
+      "LLM extraction",
+      "quantitative analysis",
+      "Gradio review",
+      "report generation"
+    ]
+  },
+  "model_policy": {
+    "phase_one_model_loading": "disabled",
+    "base_model_provider": "colab_or_local_runtime",
+    "base_model_source": "local_path_or_google_drive_or_runtime_available_model",
+    "do_not_force_huggingface_base_model": true,
+    "huggingface_allowed_for_adapter_storage_only": true,
+    "adapter_storage_provider": "huggingface_hub_optional",
+    "adapter_storage_enabled": false,
+    "adapter_hub_repo_placeholder": "YOUR_HF_USERNAME/copp-noa-step1-adapter"
+  },
+  "created_files": {
+    "step1_substages_yaml": "/content/Operational_Planning-/configs/step1_substages.yaml",
+    "source_type_rules_yaml": "/content/Operational_Planning-/configs/source_type_rules.yaml",
+    "quantitative_config_yaml": "/content/Operational_Planning-/configs/quantitative_config.yaml",
+    "model_config_yaml": "/content/Operational_Planning-/configs/model_config.yaml",
+    "step1_row_schema_yaml": "/content/Operational_Planning-/configs/step1_row_schema.yaml",
+    "source_upload_register_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260726_231122/manifest/source_upload_register.csv",
+    "source_upload_register_json": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260726_231122/manifest/source_upload_register.json"
+  },
+  "uploaded_files": [
+    {
+      "run_id": "20260726_231122",
+      "original_file_name": "COPP_Practice_Setting_Cleaned (1).docx",
+      "stored_file_name": "COPP_Practice_Setting_Cleaned (1).docx",
+      "stored_path": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260726_231122/raw_uploads/COPP_Practice_Setting_Cleaned (1).docx",
+      "file_suffix": ".docx",
+      "file_size_bytes": 55390,
+      "uploaded_at": "2026-07-26 23:14:55"
+    }
+  ]
+}

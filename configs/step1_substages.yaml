@@ -1,0 +1,162 @@
+step1_substages:
+- stage_no: '1.1'
+  name: Evidence Ingestion and Source Authority Mapping
+  purpose: Identify each source block, classify its authority and decide what it may
+    generate.
+  primary_outputs:
+  - source_block_register
+  - source_authority_score
+  - source_relevance_status
+  quantitative_methods:
+  - Source Authority Score
+  - Clarity Score
+  - Recency Score
+  - Relevance Score
+  future_use: Determines which source blocks can create higher directives and which
+    only support later COPP steps.
+- stage_no: '1.2'
+  name: Doctrinal Row-Type Classification
+  purpose: Classify extracted information into doctrinal row types.
+  primary_outputs:
+  - directive_candidate
+  - mission_candidate
+  - end_state_candidate
+  - task_candidate
+  - constraint_candidate
+  - restraint_candidate
+  - assumption_candidate
+  - risk_candidate
+  - context_only
+  quantitative_methods:
+  - Doctrinal Validity Score
+  - Classification Confidence
+  future_use: Prevents background facts or enemy intent from becoming own higher directives.
+- stage_no: '1.3'
+  name: Higher Directive Extraction
+  purpose: Extract valid higher direction from authorised sources only.
+  primary_outputs:
+  - higher_directive
+  - planning_guidance
+  - authority_basis
+  quantitative_methods:
+  - AHP
+  - MCDA
+  - Directive Priority Score
+  future_use: Feeds planning guidance, COA validity and force-structuring priorities.
+- stage_no: '1.4'
+  name: Mission, Intent and End State Derivation
+  purpose: Derive who, what, when, where, why, purpose and desired end states.
+  primary_outputs:
+  - mission_statement
+  - strategic_end_state
+  - operational_end_state
+  - implied_purpose
+  quantitative_methods:
+  - Mission Completeness Score
+  - 5W Completeness Score
+  future_use: Becomes the basis for Step 2 task derivation and Step 4 COA validity.
+- stage_no: '1.5'
+  name: Specified Tasks, Constraints and Restraints
+  purpose: Identify mandatory tasks and limits on freedom of action.
+  primary_outputs:
+  - specified_task
+  - constraint
+  - restraint
+  - force_readiness_instruction
+  quantitative_methods:
+  - Task Criticality Score
+  - Constraint Severity Score
+  - Restraint Violation Penalty
+  future_use: Becomes COA validity gates and task-to-force mapping inputs.
+- stage_no: '1.6'
+  name: Higher Assumptions and Uncertainty Register
+  purpose: Identify assumptions, indicators, contra-indicators and uncertainty.
+  primary_outputs:
+  - assumption
+  - indicator
+  - contra_indicator
+  - IR
+  - CCIR
+  quantitative_methods:
+  - Bayesian Prior
+  - Likelihood Ratio
+  - Posterior Probability
+  future_use: Supports IPOE updates, CCIR monitoring and branch/sequel triggers.
+- stage_no: '1.7'
+  name: Command Relationships and Responsibility Mapping
+  purpose: Map command, support, liaison and dependency relationships.
+  primary_outputs:
+  - controlling_HQ
+  - supported_force
+  - supporting_force
+  - liaison_link
+  - dependency
+  quantitative_methods:
+  - Network Dependency Score
+  - Command Availability Score
+  future_use: Supports joint integration, force availability and command-risk analysis.
+- stage_no: '1.8'
+  name: Initial Risk and Decision Point Extraction
+  purpose: Identify initial risks, decision triggers and possible CCIR.
+  primary_outputs:
+  - risk
+  - probability
+  - impact
+  - decision_trigger
+  - mitigation
+  quantitative_methods:
+  - Risk Score
+  - Probability Impact Matrix
+  - Decision Relevance Score
+  future_use: Feeds branch planning, reserve allocation, ISR priority and force protection.
+- stage_no: '1.9'
+  name: Initial MOE and MOP Framework
+  purpose: Convert mission, tasks and restrictions into measurable indicators.
+  primary_outputs:
+  - MOE
+  - MOP
+  - data_required
+  - measurement_frequency
+  quantitative_methods:
+  - MOE/MOP Traceability Score
+  - Measurability Score
+  future_use: Feeds campaign assessment, COA comparison and force-structuring evaluation.
+- stage_no: '1.10'
+  name: Initial Planning Guidance and Warning Order
+  purpose: Generate first commander-readable planning direction.
+  primary_outputs:
+  - warning_order
+  - 5W
+  - initial_tasks
+  - initial_risks
+  - initial_IR_CCIR
+  quantitative_methods:
+  - Warning Order Completeness Score
+  future_use: Starts subordinate planning and bridges Step 1 to Step 2.
+- stage_no: '1.11'
+  name: Integrated COPP-NOA Interpretation Layer
+  purpose: Translate extracted outputs and quantitative values into commander-readable
+    meaning.
+  primary_outputs:
+  - commander_explanation
+  - decision_supported
+  - force_structuring_relevance
+  - uncertainty_note
+  quantitative_methods:
+  - Commander Usability Score
+  - Decision Relevance Score
+  future_use: Forms basis of final staff brief, report and force-structuring recommendation.
+- stage_no: '1.12'
+  name: Human Review, Validation and Evaluation
+  purpose: Allow professional review, approval, deletion, addition and carry-forward
+    decisions.
+  primary_outputs:
+  - review_decision
+  - approved_row
+  - modified_row
+  - rejected_row
+  - carry_forward_status
+  quantitative_methods:
+  - Review Quality Score
+  - Validation Completeness Score
+  future_use: Produces validated input for Step 2.
