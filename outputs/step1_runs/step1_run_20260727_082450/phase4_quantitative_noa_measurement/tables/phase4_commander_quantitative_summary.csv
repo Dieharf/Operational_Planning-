@@ -1,0 +1,9 @@
+summary_item,value,commander_meaning
+Total Step 1 extracted rows quantified,789,Total draft Step 1 evidence-derived planning rows available for review.
+High-priority rows,0,"Rows that should be reviewed first because they strongly affect mission, authority, time, risk or force structuring."
+Medium-high priority rows,55,Rows likely useful for planning but needing validation and refinement.
+Low-priority rows,169,"Rows likely to be rejected, retained for audit, or treated only as background."
+Bayesian assumptions scored,739,Assumptions now have prior/posterior probability bands and can be linked to IR/CCIR.
+Risks and decision points scored,400,Risks now have probability-impact-urgency scores and can support early commander decisions.
+MOE/MOP candidates scored,30,Measures are identified for later campaign assessment and force-structuring feedback.
+Force-structuring signals,237,"Rows that may affect future force package, lift, escort, ISR, sea-control or logistics requirements."

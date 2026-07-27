@@ -1,0 +1,31 @@
+{
+  "project": "Integrated COPP-NOA Quantitative Decision Support Framework",
+  "run_id": "20260727_082450",
+  "phase": "Phase Four - Quantitative NOA Measurement",
+  "created_at": "2026-07-27 15:17:30",
+  "inputs": {
+    "phase2_validated_extraction_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase2_model_sourceblocks_extraction/phase2_llm_extraction_validated.csv",
+    "phase2_classified_blocks_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/source_blocks/phase2_classified_source_blocks.csv",
+    "phase3_adapter_manifest": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase3_qlora_adapter_training/phase3_adapter_manifest.json"
+  },
+  "outputs": {
+    "quantified_rows_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase4_quantitative_noa_measurement/tables/phase4_quantified_step1_rows.csv",
+    "bayesian_assumption_register_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase4_quantitative_noa_measurement/tables/phase4_bayesian_assumption_register.csv",
+    "risk_decision_point_register_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase4_quantitative_noa_measurement/tables/phase4_risk_decision_point_register.csv",
+    "mission_completeness_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase4_quantitative_noa_measurement/tables/phase4_mission_completeness.csv",
+    "moe_mop_traceability_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase4_quantitative_noa_measurement/tables/phase4_moe_mop_traceability.csv",
+    "noa_hooks_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase4_quantitative_noa_measurement/tables/phase4_noa_fleet_tactics_hooks.csv",
+    "force_structuring_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase4_quantitative_noa_measurement/tables/phase4_force_structuring_signals.csv",
+    "commander_summary_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase4_quantitative_noa_measurement/tables/phase4_commander_quantitative_summary.csv",
+    "phase4_workbook": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/artifacts/Step1_Phase4_Quantitative_NOA_Workbook.xlsx"
+  },
+  "quantitative_methods": {
+    "AHP_MCDA": "Prioritises extracted Step 1 rows by source authority, doctrine validity, mission linkage, risk, time and force relevance.",
+    "Bayesian_Assumption_Scoring": "Creates priors and posterior probability bands for assumptions using indicators and contra-indicators.",
+    "Risk_Scoring": "Scores risk using probability, impact and time urgency.",
+    "Mission_Completeness": "Checks mission/end-state rows against who, what, where, when, why, end state, restriction and force-allocation components.",
+    "MOE_MOP_Traceability": "Measures whether proposed metrics are source-linked, measurable and commander-useful.",
+    "NOA_Hook_Classification": "Classifies rows into later NOA/Fleet Tactics model hooks."
+  },
+  "status": "Phase 4 complete. Proceed to Phase 5 Gradio human review."
+}
