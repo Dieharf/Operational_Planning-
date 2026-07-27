@@ -1,0 +1,19 @@
+{
+  "run_id": "20260727_082450",
+  "phase": "Phase Five",
+  "reviewed_workbook": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/artifacts/Step1_Phase5_Human_Reviewed_Workbook.xlsx",
+  "all_reviewed_rows_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase5_gradio_human_review/tables/phase5_human_reviewed_step1_rows.csv",
+  "carry_forward_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase5_gradio_human_review/tables/phase5_carry_forward_to_step2.csv",
+  "rejected_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase5_gradio_human_review/tables/phase5_rejected_or_suppressed_rows.csv",
+  "summary_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase5_gradio_human_review/tables/phase5_review_summary.csv",
+  "summary": {
+    "total_rows": 789,
+    "reviewed_rows": 0,
+    "pending_rows": 789,
+    "carry_forward_yes": 620,
+    "rejected_or_deleted": 0,
+    "added_by_reviewer": 0,
+    "review_completion_percent": 0.0
+  },
+  "exported_at": "2026-07-27 15:27:19"
+}
