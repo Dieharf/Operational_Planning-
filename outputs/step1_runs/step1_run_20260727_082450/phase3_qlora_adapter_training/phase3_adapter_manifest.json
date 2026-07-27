@@ -1,0 +1,29 @@
+{
+  "run_id": "20260727_082450",
+  "phase": "Phase Three",
+  "adapter_type": "QLoRA",
+  "training_backend": "manual_torch_loop",
+  "trainer_used": false,
+  "datasets_library_used": false,
+  "pyarrow_used": false,
+  "base_model_dir": "/content/drive/MyDrive/colab_models/huggingface/Qwen__Qwen2.5-7B-Instruct",
+  "hf_model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "final_adapter_dir": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase3_qlora_adapter_training/adapter/final_adapter",
+  "training_examples": 642,
+  "eval_examples": 114,
+  "qlora_r": 32,
+  "qlora_alpha": 64,
+  "qlora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "max_seq_length": 4096,
+  "saved_at": "2026-07-27 14:29:58",
+  "caution": "Adapter trained on Phase 2 validated AI draft rows. Best adapter should later be retrained on human-approved rows."
+}

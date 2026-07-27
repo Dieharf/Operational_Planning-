@@ -1,0 +1,11 @@
+{
+  "run_id": "20260727_082450",
+  "phase": "Phase Three",
+  "cell": "Cell 6",
+  "dataset_loader": "python_jsonl_no_pyarrow",
+  "train_jsonl": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase3_qlora_adapter_training/datasets/train.jsonl",
+  "eval_jsonl": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase3_qlora_adapter_training/datasets/eval.jsonl",
+  "train_examples": 642,
+  "eval_examples": 114,
+  "note": "Hugging Face datasets and pyarrow deliberately avoided due binary incompatibility."
+}

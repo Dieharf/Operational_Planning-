@@ -1,0 +1,52 @@
+{
+  "project": "Integrated COPP-NOA Quantitative Decision Support Framework",
+  "run_id": "20260727_082450",
+  "phase": "Phase Three - QLoRA Adapter Dataset and Training",
+  "created_at": "2026-07-27 14:40:28",
+  "inputs": {
+    "phase2_validated_extraction_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase2_model_sourceblocks_extraction/phase2_llm_extraction_validated.csv",
+    "phase2_classified_blocks_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/source_blocks/phase2_classified_source_blocks.csv",
+    "base_model_dir": "/content/drive/MyDrive/colab_models/huggingface/Qwen__Qwen2.5-7B-Instruct"
+  },
+  "datasets": {
+    "sft_dataset_jsonl": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase3_qlora_adapter_training/datasets/step1_qlora_sft_dataset.jsonl",
+    "sft_dataset_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase3_qlora_adapter_training/datasets/step1_qlora_sft_dataset.csv",
+    "train_jsonl": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase3_qlora_adapter_training/datasets/train.jsonl",
+    "eval_jsonl": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase3_qlora_adapter_training/datasets/eval.jsonl",
+    "sft_examples": 756,
+    "train_examples": 642,
+    "eval_examples": 114
+  },
+  "adapter": {
+    "adapter_type": "QLoRA",
+    "final_adapter_dir": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase3_qlora_adapter_training/adapter/final_adapter",
+    "qlora_r": 32,
+    "qlora_alpha": 64,
+    "qlora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "evaluation": {
+    "run_id": "20260727_082450",
+    "phase": "Phase Three",
+    "cell": "Cell 11",
+    "evaluation_mode": "fast_limited_generation",
+    "sanity_json_valid": true,
+    "sanity_has_rows": true,
+    "eval_examples_checked": 3,
+    "json_valid_ratio": 1.0,
+    "has_rows_ratio": 1.0,
+    "max_eval_input_tokens": 2048,
+    "max_eval_new_tokens": 512,
+    "warning": "This is a quick adapter sanity check, not full doctrinal evaluation.",
+    "evaluated_at": "2026-07-27 14:39:15"
+  },
+  "caution": "Phase 3 adapter is trained on Phase 2 validated extraction. Retrain after human-reviewed Gradio approval for best doctrinal reliability."
+}

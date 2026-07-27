@@ -1,0 +1,100 @@
+example_id,stage_no,json_valid,has_rows,raw_output_preview,evaluated_at
+PH3_EX_00558,1.1,True,True,"{
+  ""source_block_id"": ""BLOCK_90c9b4cdba21"",
+  ""stage_no"": ""1.1"",
+  ""stage_name"": ""Initial Planning Guidance and Warning Order"",
+  ""rows"": [
+    {
+      ""output_class"": ""initial_risk"",
+      ""row_type"": ""risk"",
+      ""factor"": ""Limited missile reloads per battery"",
+      ""source_verbatim"": ""Each battery has 4 SSMs, two reloads available"",
+      ""deduction"": ""The limited number of reloads per battery could lead to reduced engagement capabilities if multiple targets need to be engaged."",
+      ""implication"": ""There is a risk that the Skagos Navy may run out of missiles before all potential threats are neutralized."",
+      ""action_planning_guidance"": ""Plan for alternative missile sources or ensure that additional reloads are available to sustain operations."",
+      ""noa_method_required"": ""Calculate the total number of SSMs and reloads available across all batteries."",
+      ""quant_inputs_required"": ""Number of SSMs per battery, number of reloads per battery, total number of batteries."",
+      ""quant_method_status"": ""Deferred"",
+      ""quantitative_reasoning"": ""This will help determine the overall missile inventory and identify any potential shortfalls."",
+      ""fleet_tactics_hook"": """",
+      ""moe_candidate"": """",
+      ""mop_candidate"": """",
+      ""assumption"": ""Assume current missile reload levels remain constant unless otherwise specified."",
+      ""indicator"": ""Missile usage rate exceeding reload capacity"",
+      ""contra_indicator"": ""Missile usage rate within reload capacity"",
+      ""linked_ir"": ""IR_03: Missile reload status"",
+      ""linked_ccir"": ""CCIR_03: Missile inventory and availability"",
+      ""linked_decision_point"": ""DP_03: Decision on missile resupply"",
+      ""commander_explanation"": ""The limited missile reloads per battery pose a risk to sustained engagement capabilities."",
+      ""force_structuring_relevance"": ""Relevant to understanding the sustainability of current force structure."",
+      ""model_confidence"": 0.0,
+      ""model_caution"": """"
+    }
+  ]
+}",2026-07-27 14:36:43
+PH3_EX_00176,1.4,True,True,"{
+  ""source_block_id"": ""BLOCK_2696439b8be5"",
+  ""stage_no"": ""1.4"",
+  ""stage_name"": ""Mission, Intent and End State Derivation"",
+  ""rows"": [
+    {
+      ""output_class"": ""mission"",
+      ""row_type"": ""derived"",
+      ""factor"": ""CoD General Aerys Targaryen's directive to Skagos Defence Forces"",
+      ""source_verbatim"": ""CoD General Aerys Targaryen has directed the Skagos Defence Forces to oppose any evacuation of immigrants and diaspora from Skagos."",
+      ""deduction"": ""The mission is to prevent the evacuation of immigrants and diaspora from Skagos."",
+      ""implication"": ""This mission directly conflicts with humanitarian efforts to assist these groups."",
+      ""action_planning_guidance"": ""Develop strategies to counteract the Skagos Defence Forces' opposition to evacuation."",
+      ""noa_method_required"": ""Calculate the number of Skagos Defence Forces personnel and equipment."",
+      ""quant_inputs_required"": ""Number of Skagos Defence Forces personnel, types of equipment, and their current deployment status."",
+      ""quant_method_status"": ""Deferred"",
+      ""quantitative_reasoning"": ""Understanding the scale of the opposing force will help in planning countermeasures."",
+      ""fleet_tactics_hook"": """",
+      ""moe_candidate"": """",
+      ""mop_candidate"": """",
+      ""assumption"": ""Assume that the Skagos Defence Forces will adhere to General Aerys Targaryen's directive."",
+      ""indicator"": ""Reports of Skagos Defence Forces activities near assembly areas for immigrants and diaspora."",
+      ""contra_indicator"": ""Decrease in reports of Skagos Defence Forces activities near assembly areas."",
+      ""linked_ir"": """",
+      ""linked_ccir"": """",
+      ""linked_decision_point"": """",
+      ""commander_explanation"": """",
+      ""force_structuring_relevance"": """",
+      ""model_confidence"": 0.0,
+      ""model_caution"": """"
+    }
+  ]
+}",2026-07-27 14:37:54
+PH3_EX_00595,1.1,True,True,"{
+  ""source_block_id"": ""BLOCK_9f9a35888e2d"",
+  ""stage_no"": ""1.1"",
+  ""stage_name"": ""Initial Planning Guidance and Warning Order"",
+  ""rows"": [
+    {
+      ""output_class"": ""warning_order_input"",
+      ""row_type"": ""strategic_end_state"",
+      ""factor"": ""The CoD has ordered redeployment of two Army battalions; exact positions are uncertain."",
+      ""source_verbatim"": ""The CoD has ordered redeployment of two Army battalions; exact positions are uncertain."",
+      ""deduction"": ""Two Army battalions are being redeployed but their exact positions are unknown."",
+      ""implication"": ""There is uncertainty about the current and future disposition of these battalions."",
+      ""action_planning_guidance"": ""Monitor the movements of the redeployed battalions and update the force structure accordingly."",
+      ""noa_method_required"": ""Track the movement of the redeployed battalions using intelligence and surveillance assets."",
+      ""quant_inputs_required"": ""Current location and expected destination of the redeployed battalions."",
+      ""quant_method_status"": ""Deferred"",
+      ""quantitative_reasoning"": ""Quantify the time required for the battalions to reach their new positions and assess the impact on overall force structure."",
+      ""fleet_tactics_hook"": """",
+      ""moe_candidate"": """",
+      ""mop_candidate"": """",
+      ""assumption"": ""Assume that the redeployment will take place within the next few weeks."",
+      ""indicator"": ""Reports of battalion movements."",
+      ""contra_indicator"": ""No reports of battalion movements."",
+      ""linked_ir"": """",
+      ""linked_ccir"": """",
+      ""linked_decision_point"": """",
+      ""commander_explanation"": """",
+      ""force_structuring_relevance"": """",
+      ""model_confidence"": 0.0,
+      ""model_caution"": """"
+    }
+  ]
+}",2026-07-27 14:39:15
