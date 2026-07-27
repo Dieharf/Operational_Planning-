@@ -1,0 +1,19 @@
+{
+  "run_id": "20260727_082450",
+  "generated_at": "2026-07-27 15:33:12",
+  "summary": {
+    "accepted_rows": 789,
+    "carry_forward_to_step2": 620,
+    "rejected_or_suppressed": 0,
+    "planning_guidance_entries": 620,
+    "assumption_entries": 850,
+    "ir_entries": 145,
+    "ccir_entries": 204,
+    "decision_point_entries": 158,
+    "noa_method_entries": 617,
+    "force_structuring_entries": 252
+  },
+  "commander_interpretation": "Step 1 has converted higher direction, reviewed source evidence, quantitative scoring and human validation into a carry-forward planning register for Step 2. The output is not merely an extracted table; it gives the staff a source-linked basis for situation analysis, assumptions, IR/CCIR development, decision points, NOA method selection and force-structuring implications.",
+  "quantitative_interpretation": "AHP/MCDA scores were used to prioritise rows by source authority, doctrinal validity, mission linkage, risk, time sensitivity and force-structuring relevance. Bayesian scoring was used for assumptions. Risk scoring used probability, impact and time urgency. MOE/MOP and NOA hooks identify which rows can become measurable variables in later COPP steps.",
+  "next_step": "Use the final carry-forward register as the input baseline for COPP Step 2 Situation Analysis and IPOE. Step 2 should inherit the approved planning guidance, assumptions, IR, CCIR, decision points, NOA methods and force-structuring signals from this package."
+}

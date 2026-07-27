@@ -1,0 +1,46 @@
+{
+  "project": "Integrated COPP-NOA Quantitative Decision Support Framework",
+  "run_id": "20260727_082450",
+  "phase": "Phase Six - Final Step 1 COPP-NOA Output",
+  "created_at": "2026-07-27 15:34:54",
+  "inputs": {
+    "phase5_reviewed_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase5_gradio_human_review/tables/phase5_human_reviewed_step1_rows.csv",
+    "phase5_carry_forward_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase5_gradio_human_review/tables/phase5_carry_forward_to_step2.csv",
+    "phase4_bayesian_register": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase4_quantitative_noa_measurement/tables/phase4_bayesian_assumption_register.csv",
+    "phase4_risk_register": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase4_quantitative_noa_measurement/tables/phase4_risk_decision_point_register.csv",
+    "phase4_moe_mop_register": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase4_quantitative_noa_measurement/tables/phase4_moe_mop_traceability.csv",
+    "phase4_force_register": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase4_quantitative_noa_measurement/tables/phase4_force_structuring_signals.csv"
+  },
+  "outputs": {
+    "final_word_report": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase6_final_step1_output/reports/Final_Step1_COPP_NOA_Output_Report.docx",
+    "final_workbook": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase6_final_step1_output/artifacts/Final_Step1_COPP_NOA_Output_Workbook.xlsx",
+    "final_zip_package": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/artifacts/Final_Step1_COPP_NOA_Output_Package.zip",
+    "final_higher_directives_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase6_final_step1_output/tables/step1_1_final_higher_directives.csv",
+    "final_4cf_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase6_final_step1_output/tables/step1_2_final_4cf_directive_analysis.csv",
+    "final_assumptions_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase6_final_step1_output/tables/step1_3_final_assumptions.csv",
+    "final_command_relationships_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase6_final_step1_output/tables/step1_4_final_command_relationships.csv",
+    "final_commander_guidance_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase6_final_step1_output/tables/step1_5_final_commander_initial_guidance.csv",
+    "final_warning_order_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase6_final_step1_output/tables/step1_6_final_initial_warning_order_inputs.csv",
+    "final_master_register_csv": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase6_final_step1_output/tables/step1_7_final_master_planning_register.csv",
+    "planning_guidance_register": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase6_final_step1_output/tables/final_planning_guidance_register.csv",
+    "assumption_register": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase6_final_step1_output/tables/final_assumption_register.csv",
+    "ir_register": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase6_final_step1_output/tables/final_ir_register.csv",
+    "ccir_register": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase6_final_step1_output/tables/final_ccir_register.csv",
+    "decision_point_register": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase6_final_step1_output/tables/final_decision_point_register.csv",
+    "noa_method_register": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase6_final_step1_output/tables/final_noa_method_register.csv",
+    "force_structuring_register": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/phase6_final_step1_output/tables/final_force_structuring_register.csv"
+  },
+  "summary": {
+    "accepted_rows": 789,
+    "carry_forward_to_step2": 620,
+    "rejected_or_suppressed": 0,
+    "planning_guidance_entries": 620,
+    "assumption_entries": 850,
+    "ir_entries": 145,
+    "ccir_entries": 204,
+    "decision_point_entries": 158,
+    "noa_method_entries": 617,
+    "force_structuring_entries": 252
+  },
+  "status": "Phase 6 complete. Final Step 1 COPP-NOA package generated."
+}
