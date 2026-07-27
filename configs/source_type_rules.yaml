@@ -1,0 +1,150 @@
+source_types:
+- source_class: LEGAL_POLITICAL_AUTHORITY
+  authority_weight: 1.0
+  can_generate_higher_directive: true
+  typical_indicators:
+  - parliamentary resolution
+  - cabinet committee
+  - government authority
+  - political direction
+  - legal mandate
+  - authorised military action
+  allowed_outputs:
+  - authority_basis
+  - strategic_constraint
+  - political_limit
+  - strategic_end_state
+- source_class: HIGHER_OPERATIONAL_DIRECTIVE
+  authority_weight: 1.0
+  can_generate_higher_directive: true
+  typical_indicators:
+  - operation directive
+  - op directive
+  - mission
+  - end state
+  - execution
+  - forces
+  - considerations
+  - you are to
+  allowed_outputs:
+  - mission
+  - end_state
+  - specified_task
+  - constraint
+  - restraint
+  - force_allocation
+  - planning_guidance
+- source_class: COMMANDER_DIRECTION
+  authority_weight: 0.95
+  can_generate_higher_directive: true
+  typical_indicators:
+  - commander-in-chief
+  - commander directed
+  - complete plan by
+  - ready for deployment
+  - briefing
+  - planning process
+  allowed_outputs:
+  - planning_guidance
+  - timeline
+  - warning_order_input
+  - readiness_instruction
+- source_class: OWN_FORCE_AVAILABILITY
+  authority_weight: 0.85
+  can_generate_higher_directive: false
+  typical_indicators:
+  - available force levels
+  - own forces
+  - ships
+  - aircraft
+  - infantry battalion
+  - special forces
+  - lift aircraft
+  - passenger capacity
+  allowed_outputs:
+  - force_availability_input
+  - capability_variable
+  - force_structuring_input
+- source_class: INTELLIGENCE_UPDATE
+  authority_weight: 0.75
+  can_generate_higher_directive: false
+  typical_indicators:
+  - intelligence
+  - diary of events
+  - likely
+  - may
+  - could
+  - assessed
+  - threat
+  - enemy
+  - militia
+  - external support
+  allowed_outputs:
+  - assumption_candidate
+  - risk_candidate
+  - IR
+  - CCIR
+  - enemy_intent
+  - decision_point_candidate
+- source_class: ENEMY_FORCE_ORBAT
+  authority_weight: 0.7
+  can_generate_higher_directive: false
+  typical_indicators:
+  - enemy forces
+  - armed forces
+  - army
+  - navy
+  - air defence
+  - missile
+  - submarine
+  - frigate
+  - force levels
+  allowed_outputs:
+  - threat_variable
+  - risk_candidate
+  - force_ratio_input
+  - fleet_tactics_input
+- source_class: GEOGRAPHY_INFRASTRUCTURE
+  authority_weight: 0.6
+  can_generate_higher_directive: false
+  typical_indicators:
+  - geography
+  - terrain
+  - airport
+  - seaport
+  - harbour
+  - road
+  - telecommunications
+  - climate
+  - hydrography
+  allowed_outputs:
+  - step2_factor
+  - mobility_variable
+  - infrastructure_variable
+  - operational_factor
+- source_class: BACKGROUND_CONTEXT
+  authority_weight: 0.3
+  can_generate_higher_directive: false
+  typical_indicators:
+  - history
+  - background
+  - economic overview
+  - demography
+  - politics
+  - culture
+  allowed_outputs:
+  - context_only
+- source_class: UNKNOWN
+  authority_weight: 0.2
+  can_generate_higher_directive: false
+  typical_indicators: []
+  allowed_outputs:
+  - requires_human_review
+hard_rules:
+- Enemy intent must not be converted into own higher directive.
+- Geography and infrastructure facts must not create Step 1 directives.
+- Historical background must not create mission, task, constraint or restraint.
+- Only authorised sources may create mission, end state, specified tasks, constraints
+  or restraints.
+- Uncertain intelligence may create assumptions, risks, IR and CCIR, but not own directives.
+- Own force availability creates force-structuring variables, not mission authority.

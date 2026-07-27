@@ -1,0 +1,29 @@
+{
+  "run_id": "20260727_082450",
+  "phase": "Phase Two",
+  "cell": "Cell 8",
+  "model_backend": "transformers",
+  "hf_model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "base_model_dir": "/content/drive/MyDrive/colab_models/huggingface/Qwen__Qwen2.5-7B-Instruct",
+  "health_check": {
+    "model_health": "ok",
+    "task_understood": true,
+    "supported_task": "COPP Step 1 extraction",
+    "note": "ready for structured extraction"
+  },
+  "structured_test": {
+    "rows": [
+      {
+        "output_class": "",
+        "row_type": "",
+        "factor": "",
+        "deduction": "",
+        "implication": "",
+        "action_planning_guidance": "",
+        "noa_method_required": "",
+        "commander_explanation": "The commander directed that the operational plan must be completed by 29 July."
+      }
+    ]
+  },
+  "checked_at": "2026-07-27 08:33:24"
+}

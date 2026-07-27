@@ -1,0 +1,10 @@
+{
+  "run_id": "20260727_082450",
+  "phase": "Phase Two",
+  "model_provider": "Hugging Face Hub",
+  "hf_model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "base_model_dir": "/content/drive/MyDrive/colab_models/huggingface/Qwen__Qwen2.5-7B-Instruct",
+  "offline_mode_disabled": true,
+  "downloaded_at": "2026-07-27 08:28:57",
+  "note": "Base model downloaded from Hugging Face using token. Cell 7 should load BASE_MODEL_DIR locally."
+}

@@ -1,0 +1,84 @@
+general_policy:
+  principle: COPP and NOA run in tandem.
+  warning: Do not force a quantitative model where structured inputs are missing.
+  step1_rule: Step 1 may calculate AHP, initial risk, mission completeness, MOE/MOP
+    traceability and Bayesian priors. Fleet Tactics models are usually variable hooks
+    in Step 1.
+models:
+  AHP_MCDA:
+    used_for:
+    - directive_priority
+    - task_criticality
+    - constraint_importance
+    - force_structuring_relevance
+    criteria:
+    - mission_criticality
+    - source_authority
+    - time_sensitivity
+    - restriction_effect
+    - force_structuring_impact
+    future_use:
+    - COA validity
+    - COA comparison
+    - force allocation
+    - capability prioritisation
+  Bayesian_Probability:
+    used_for:
+    - assumption_confidence
+    - uncertain_enemy_action
+    - host_support_continuity
+    - external_actor_behaviour
+    outputs:
+    - prior_probability
+    - indicator
+    - contra_indicator
+    - likelihood_ratio
+    - posterior_probability
+    future_use:
+    - IPOE update
+    - CCIR monitoring
+    - branch_trigger
+    - sequel_trigger
+  Risk_Scoring:
+    used_for:
+    - threat_risk
+    - political_risk
+    - timeline_risk
+    - force_protection_risk
+    - mission_failure_risk
+    criteria:
+    - probability
+    - impact
+    - time_urgency
+    - commander_decision_relevance
+    future_use:
+    - risk mitigation
+    - reserve planning
+    - decision points
+    - ISR priority
+  MOE_MOP:
+    used_for:
+    - mission_success_measurement
+    - task_performance_measurement
+    - restriction_compliance
+    - force_readiness
+    future_use:
+    - campaign monitoring
+    - COA validation
+    - operational assessment
+    - force_structuring_evaluation
+  Fleet_Tactics_NOA_Hooks:
+    used_for:
+    - search_and_scouting
+    - counter_scouting
+    - salvo_model
+    - sea_control_contest
+    - escort_requirement
+    - threat_rings
+    - force_protection
+    step1_status: Identify variables and model hooks only unless sufficient data exists.
+    future_use:
+    - enemy_COA_development
+    - own_COA_development
+    - wargaming
+    - force_package_design

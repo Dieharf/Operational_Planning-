@@ -1,0 +1,13 @@
+stage_no,stage_name,row_count
+1.1,Evidence Ingestion and Source Authority Mapping,59
+1.10,Initial Planning Guidance and Warning Order,87
+1.11,Integrated COPP-NOA Interpretation Layer,116
+1.12,"Human Review, Validation and Evaluation",64
+1.2,Doctrinal Row-Type Classification,51
+1.3,Higher Directive Extraction,52
+1.4,"Mission, Intent and End State Derivation",74
+1.5,"Specified Tasks, Constraints and Restraints",81
+1.6,Higher Assumptions and Uncertainty Register,105
+1.7,Command Relationships and Responsibility Mapping,22
+1.8,Initial Risk and Decision Point Extraction,54
+1.9,Initial MOE and MOP Framework,24

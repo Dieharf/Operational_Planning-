@@ -1,0 +1,14 @@
+{
+  "run_id": "20260727_082450",
+  "phase": "Phase Two",
+  "cell": "Cell 7",
+  "model_backend": "transformers",
+  "hf_model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "base_model_dir": "/content/drive/MyDrive/colab_models/huggingface/Qwen__Qwen2.5-7B-Instruct",
+  "max_model_len": 32768,
+  "temperature": 0.15,
+  "top_p": 0.9,
+  "max_tokens": 2400,
+  "use_local_adapter": false,
+  "loaded_at": "2026-07-27 08:33:15"
+}

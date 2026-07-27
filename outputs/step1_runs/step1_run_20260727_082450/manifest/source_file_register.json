@@ -1,0 +1,17 @@
+[
+  {
+    "run_id": "20260727_082450",
+    "source_file_id": "SRCFILE_001",
+    "file_name": "COPP_Practice_Setting_Cleaned (1).docx",
+    "stored_path": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/raw_uploads/COPP_Practice_Setting_Cleaned (1).docx",
+    "file_suffix": ".docx",
+    "file_size_bytes": 55390,
+    "initial_source_hint": "SETTING_DOCUMENT",
+    "initial_authority_weight": 0.8,
+    "human_confirmed_source_type": "",
+    "human_notes": "",
+    "registered_at": "2026-07-27 08:28:04",
+    "phase_one_original_path": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/raw_uploads/COPP_Practice_Setting_Cleaned (1).docx",
+    "resolved_from_phase_one_path": "/content/Operational_Planning-/outputs/step1_runs/step1_run_20260727_082450/raw_uploads/COPP_Practice_Setting_Cleaned (1).docx"
+  }
+]
